@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediMate-AI | Healthcare Assistant</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <div>
+                <h2>MediMate-AI</h2>
+                <span>Healthcare Assistant</span>
+            </div>
+        </div>
+
+        <div class="menu-label">MAIN MENU</div>
+
+        <nav>
+            <a href="#" class="nav-item active">
+                <i class="fa-solid fa-house"></i> Dashboard
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-robot"></i> AI Chat
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-file-medical"></i> Medical Reports
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-pills"></i> Medicine Guide
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-book-medical"></i> Health Library
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-code"></i> Medical Coding
+            </a>
+        </nav>
+
+        <div class="menu-label">PERSONAL</div>
+
+        <nav>
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-clock-rotate-left"></i> Chat History
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fa-solid fa-gear"></i> Settings
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">M</div>
+                <div>
+                    <strong>MediMate User</strong>
+                    <small>Personal Assistant</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h3>Healthcare Dashboard</h3>
+                <p>Your intelligent healthcare companion</p>
+            </div>
+            <div class="topbar-right">
+                <span class="status">
+                    <i class="fa-solid fa-circle"></i> AI Assistant
+                </span>
+                <div class="avatar">M</div>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <span class="welcome-tag">WELCOME TO MEDIMATE</span>
+                <h1>Your Health, <span>Our Priority.</span></h1>
+                <p>
+                    Explore healthcare knowledge, understand medical
+                    information and get assistance from your AI companion.
+                </p>
+            </div>
+            <div class="welcome-icon">
+                <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+        </section>
+
+        <section class="section-heading">
+            <div>
+                <h2>Explore Services</h2>
+                <p>Everything you need in one healthcare platform.</p>
+            </div>
+        </section>
+
+        <section class="service-grid">
+
+            <div class="service-card">
+                <div class="service-icon blue">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <h3>AI Health Chat</h3>
+                <p>Ask health-related questions and explore medical knowledge.</p>
+                <a href="#chat">Start Chat <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon green">
+                    <i class="fa-solid fa-file-medical"></i>
+                </div>
+                <h3>Medical Reports</h3>
+                <p>Get assistance understanding your medical reports.</p>
+                <a href="#">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon purple">
+                    <i class="fa-solid fa-pills"></i>
+                </div>
+                <h3>Medicine Guide</h3>
+                <p>Learn about medicines, their uses and precautions.</p>
+                <a href="#">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon orange">
+                    <i class="fa-solid fa-book-medical"></i>
+                </div>
+                <h3>Health Library</h3>
+                <p>Explore healthcare topics and educational resources.</p>
+                <a href="#">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon pink">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>Medical Coding</h3>
+                <p>Learn CPC, COC, CIC, CPB and CRC coding concepts.</p>
+                <a href="#">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon teal">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                </div>
+                <h3>Chat History</h3>
+                <p>Access your previous AI conversations.</p>
+                <a href="#">Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+        </section>
+
+        <section class="chat-section" id="chat">
+            <div class="chat-heading">
+                <div class="service-icon blue">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div>
+                    <h2>Ask MediMate AI</h2>
+                    <p>Your healthcare knowledge assistant</p>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="bot-message">
+                    <div class="bot-avatar">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <div class="message-content">
+                        <strong>MediMate AI</strong>
+                        <p>Hello! Welcome to MediMate-AI.
+                           How can I help you today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="chatForm" class="chat-input">
+                <input type="text" id="userInput"
+                       placeholder="Ask your healthcare question..."
+                       autocomplete="off" required>
+                <button type="submit">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Send
+                </button>
+            </form>
+
+            <p class="disclaimer">
+                <i class="fa-solid fa-circle-info"></i>
+                MediMate-AI provides educational information, not a
+                medical diagnosis or a substitute for professional care.
+            </p>
+        </section>
+
+        <footer>
+            © 2026 MediMate-AI. All rights reserved.
+        </footer>
+
+    </main>
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
